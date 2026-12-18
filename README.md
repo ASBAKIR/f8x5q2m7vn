@@ -1,4 +1,3 @@
-# kelgames-games-6
+# KELGAMES
 
-KELGAMES oyun dosyaları (6. parça).
-https://acucore-1329.github.io/kelgames-games-6/
+Oyun dosyaları.
